@@ -1,2 +1,5 @@
 chatbot/frontend
 chatbot/
+
+.env
+node_modules/

@@ -1,6 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRight, Sparkles, Zap, Layers, Globe } from 'lucide-react';
+import Chatbot from './Chatbot';
 
 const fadeIn = {
   hidden: { opacity: 0, y: 40 },
@@ -144,6 +145,7 @@ export default function LandingPage({ setActiveTab }) {
           ))}
         </motion.div>
       </section>
+      <Chatbot />
     </div>
   );
 }
